@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Medicore")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2bf58ed75af142d3ae5de1ec35a1a8a0d43315b7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a30b46678e33cf229a83746dc3da0dbaa71354e2")]
 [assembly: System.Reflection.AssemblyProductAttribute("Medicore")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Medicore")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
